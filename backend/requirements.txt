@@ -1,7 +1,7 @@
 # Core Web Framework
 fastapi==0.110.0
 uvicorn==0.27.1
-python-multipart==0.0.9
+python-multipart==0.0.31
 email-validator==2.1.0.post1
 
 # Database & ORM
@@ -13,9 +13,9 @@ pgvector==0.2.4
 
 # JWT & Security
 # Using python-jose or similar for FastAPI JWT if needed, but keeping existing for now if compatible
-cryptography==41.0.7
+cryptography==50.0.0
 hvac==1.2.1
-PyJWT==2.9.0
+PyJWT==2.15.0
 bcrypt==4.1.2
 
 # Task Queue & Async
@@ -24,7 +24,7 @@ redis==5.0.1
 gevent==23.9.1
 
 # Configuration
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 pydantic==2.6.3
 pydantic-settings==2.2.1
 
@@ -38,7 +38,7 @@ google-auth-httplib2>=0.2.0
 # Storage & File Processing
 minio==7.2.15
 boto3==1.29.7
-Pillow==10.1.0
+Pillow==13.0.0
 PyMuPDF>=1.27.1
 PyMuPDF4LLM>=0.3.0
 python-docx==0.8.11
@@ -53,15 +53,15 @@ spacy==3.7.2
 pytesseract==0.3.10
 
 # Data Processing & Utilities
-requests==2.31.0
+requests==2.33.0
 six==1.16.0
 httpx==0.25.2
 
 # Message Queue
-kafka-python==2.0.2
+kafka-python==2.3.2
 
 # Monitoring & Observability
-opentelemetry-api==1.21.0
+opentelemetry-api==1.45.2
 opentelemetry-sdk==1.21.0
 opentelemetry-exporter-otlp==1.21.0
 openinference-instrumentation-openai==0.1.9
